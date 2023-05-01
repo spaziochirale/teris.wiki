@@ -9,5 +9,5 @@ La trasmissione verso il sistema di elaborazione e monitoraggio avviene utilizza
 
 La versione sperimentale del progetto sfrutta la piattaforma open source [The Things Network](https://www.thethingsnetwork.org/) (TTN) ed è il primo progetto condotto nell'ambito della [Community TTN Lazio](https://www.thethingsnetwork.org/community/lazio/).
 
-[Architettura del sistema](/Architettura-del-sistema-Teris-Control).
+[Architettura del sistema](https://github.com/spaziochirale/teris/wiki/Architettura-del-sistema-Teris-Control).
 

@@ -1,3 +1,3 @@
-Il progetto Teris Control
-Architettura del sistema
-Il protocollo LoRaWan
+* Il progetto Teris Control
+* Architettura del sistema
+* Il protocollo LoRaWan

@@ -1,5 +1,5 @@
-# TERIS CONTROL - SOLAR SYSTEM CONTROL
-**TERIS** è il progetto sperimentale per la realizzazione di una piattaforma di monitoraggio di impianti solari, di tipo IoT, basata sul protocollo LoRaWan.
+
+**TERIS CONTROL** è il progetto sperimentale per la realizzazione di una piattaforma di monitoraggio di impianti solari, di tipo IoT, basata sul protocollo LoRaWan.
 
 L'obiettivo del progetto è la realizzazione di una piattaforma che consenta il monitoraggio remoto degli impianti solari e la manutenzione predittiva, attraverso l'acquisizione dei principali parametri di esercizio dell'impianto e l'elaborazione degli stessi sia attraverso sistemi convenzionali, sia attraverso tecnologie di machine learning.
 

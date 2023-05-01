@@ -1,4 +1,4 @@
-# Architettura del sistema Teris Control
+
 Un **impianto fotovoltaico** è costituito da una o più installazioni di **pannelli fotovoltaici** e da una serie di dispositivi che servono per la gestione della potenza elettrica erogata e prodotta.
 
 I principali dispositivi presi in considerazione nel nostro progetto sono:

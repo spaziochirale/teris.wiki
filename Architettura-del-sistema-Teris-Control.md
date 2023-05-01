@@ -11,7 +11,7 @@ Gli **inverter** sono responsabili della conversione della tensione continua, pr
 
 I meter sono **dispositivi**, solitamente installati nei quadri elettrici, che rilevano i parametri elettrici sulla rete di distribuzione dell'energia, che si trova a valle degli inverter. 
 
-Tutti i tipi di dispositivi considerati nel nostro progetto dispongono di interfacce di comunicazione seriali, in grado di comunicare con un dispositivo di interrogazione su interfaccia **RS485**, secondo lo standard industriale noto come **ModBus**. 
+Tutti i tipi di dispositivi considerati nel nostro progetto dispongono di interfacce di comunicazione seriali, in grado di comunicare con un dispositivo di interrogazione su interfaccia **RS485**, secondo lo standard industriale noto come [ModBus](https://github.com/spaziochirale/teris/wiki/Il-protocollo-ModBus). 
 
 L'interrogazione dei dispositivi avviene a cura di appositi _**device**_, dotati da un lato di interfaccia **ModBus RTU** (ModBus over RS485) e dall'altro di modem di comunicazione wireless compatibile con il protocollo **LoRa**.
 

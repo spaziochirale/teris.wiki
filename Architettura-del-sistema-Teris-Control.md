@@ -17,7 +17,7 @@ L'interrogazione dei dispositivi avviene a cura di appositi _**device**_, dotati
 
 Il sistema di controllo e monitoraggio è realizzato attraverso una _**web application**_ installata su un server raggiungibile via rete **Internet** e fruibile dagli utenti in modalità **cloud**.
 
-I dati raggiungono l'applicazione in cloud attraverso una infrastruttura conforme al protocollo [**LoRaWan**](https://github.com/spaziochirale/teris/wiki/Il-protocollo-LoRaWan), costituita da una rete di **gateway** installati sul territorio e da un network server LoRaWan.
+I dati raggiungono l'applicazione in cloud attraverso una infrastruttura conforme al protocollo [LoRaWan](https://github.com/spaziochirale/teris/wiki/Il-protocollo-LoRaWan), costituita da una rete di **gateway** installati sul territorio e da un network server LoRaWan.
 
 
 

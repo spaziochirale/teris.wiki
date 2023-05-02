@@ -31,4 +31,4 @@ La modulazione LoRa funziona nel seguente modo:
 
 4. Adattività del data rate: In alcune implementazioni di LoRaWAN, è possibile utilizzare l'Adaptive Data Rate (ADR), un meccanismo che permette alla rete di ottimizzare dinamicamente il data rate in base alle condizioni del canale radio e al carico di traffico, al fine di massimizzare l'efficienza energetica e la capacità della rete.
 
-In sintesi, la modulazione LoRa utilizza una combinazione di Chirp Spread Spectrum, Spreading Factor variabile e codifica Forward Error Correction per offrire una comunicazione a lunga distanza a bassa potenza con elevata resistenza agli interferenti e basso consumo energetico, ideale per applicazioni IoT e M2M.
+La combinazione di Chirp Spread Spectrum, Spreading Factor variabile e codifica Forward Error Correction di LoRa è il segreto per offrire una comunicazione a lunga distanza a bassa potenza con elevata resistenza agli interferenti e basso consumo energetico, ideale per applicazioni IoT e M2M.
